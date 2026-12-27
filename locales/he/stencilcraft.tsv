@@ -1,0 +1,316 @@
+# עברית (he) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Action	פעולה
+	Add Anchor Points	הוספת נקודות עוגן
+	Bevel	שיפוע
+	Blank	ריק
+	Brightness	בהירות
+	Brush	מברשת
+	Character Spacing	ריווח תווים
+	Clear Guides	ניקוי קווי עזר
+	Concentric	משותף-מרכז
+	Contiguous	רציף
+	Contour	קו מתאר
+	Count	ספירה
+	Crop Image	חיתוך תמונה
+	Custom…	מותאם אישית…
+	Despeckle	הסר נקודות
+	Distribute spacing	פיזור ריווח
+	Document Setup…	הגדרת מסמך…
+	Documentation	תיעוד
+	Exclude	הוצאה מן הכלל
+	Expand Appearance	הרחבת מראה
+	Expand…	הרחבה…
+	Fill Color	צבע מילוי
+	Filters	מסננים
+	Find and Replace…	חיפוש והחלפה…
+	Fisheye	עין דג (Fisheye)
+	Flag	דגל
+	Freehand	יד חופשית
+	Gap	מרווח
+	Glyphs	גליפים
+	Graphic Styles	סגנונות גרפיים
+	Greek	יווני
+	Greyscale	גווני אפור
+	Grid	רשת
+	Grid spacing	מרווח רשת
+	Group name	שם קבוצה
+	Guides	קווי עזר
+	Hand	יד
+	Image Trace	עקיבת תמונה (Image Trace)
+	Increment angle	זווית קידום
+	Inverse	היפוך בחירה
+	Lasso Select	בחירה בלאסו
+	Line Spacing	ריווח שורות
+	Lock Guides	נעילת קווי עזר
+	Make Compound Path	יצירת נתיב מורכב
+	Make Guides	יצירת קווי עזר
+	Minus Back	חיסור אובייקט אחורי
+	Minus Front	חיסור אובייקט קדמי
+	No Fill	ללא מילוי
+	Offset…	היסט…
+	Open folder	פתיחת תיקייה
+	Ornaments	קישוטים
+	Outline Stroke	המרת קו מתאר לנתיב
+	Page Setup	הגדרת עמוד
+	Page width	רוחב עמוד
+	Paste in Back	הדבקה מאחור
+	Paste in Front	הדבקה מלפנים
+	Paste in Place	הדבק במקום
+	Perpendicular	מאונך
+	Pixel Preview	תצוגה מקדימה של פיקסלים
+	Place…	מיקום…
+	Print resolution	רזולוציית הדפסה
+	Quit	צא
+	Rasterize…	המרה לרסטר…
+	Registration Marks	סימוני רישום
+	Release Compound Path	שחרור נתיב מורכב
+	Release Guides	שחרור קווי עזר
+	Reset Workspace	איפוס סביבת עבודה
+	Reverse Path Direction	היפוך כיוון נתיב
+	Rotate 180°	סובב 180°
+	Rotate 90° Clockwise	סובב 90° עם כיוון השעון
+	Rotate View	סבב תצוגה
+	Rotate view	סיבוב התצוגה
+	Row	שורה
+	Rulers	סרגלים
+	Selections	בחירות
+	Shape	צורה
+	Shear	גזירה
+	Shear…	גזירה (Shear)…
+	Show Guides	הצגת קווי עזר
+	Sides	צלעות
+	Smart Guides	קווים מנחים חכמים
+	Smooth	חלק
+	Snap to Grid	הצמדה לרשת
+	Solid fill	מילוי אחיד
+	Spiral	ספירלה
+	Start Recording	התחל הקלטה
+	Start angle	זווית התחלה
+	Stroke	קו מתאר
+	Text size	גודל טקסט
+	Unite	איחוד
+	Unlock All	ביטול נעילת הכול
+	All Artwork Above	כל הגרפיקה מעל
+	All Text Objects	כל אובייקטי הטקסט
+	All on Same Layers	הכול באותן שכבות
+	Apply Last Effect	החלת אפקט אחרון
+	Auto Spell Check	בדיקת איות אוטומטית
+	Bleed	גלישת דפוס
+	Character spacing	מרווח בין תווים
+	Clean Up…	ניקוי…
+	Clipping Masks	מסכות חיתוך
+	Close Path	סגירת נתיב
+	Convert Anchor Point	המרת נקודת עוגן
+	Copyright Symbol	סמל זכויות יוצרים
+	Create Outlines	יצירת קווי מתאר
+	Create Trim Marks	יצירת סימני חיתוך
+	Delete Point	מחיקת נקודה
+	Delete Preset	מחיקת תבנית
+	Distribute Horizontally	פיזור אופקית
+	Distribute Vertically	פיזור אנכית
+	Edit Clipping Path	עריכת נתיב חיתוך
+	Edit Custom Dictionary…	עריכת מילון מותאם אישית…
+	Edit Selection…	עריכת בחירה…
+	Envelope Options…	אפשרויות מעטפת…
+	Expand Shape	הרחבת צורה
+	Export As PNG…	ייצוא כ-PNG…
+	Export As SVG…	ייצוא כ-SVG…
+	Export Selection…	ייצוא בחירה…
+	Fill & Stroke	מילוי וקו מתאר
+	Find Font…	חיפוש גופן…
+	Fit to Page	התאמה לעמוד
+	Font Family	משפחת גופנים
+	Font Family & Style	משפחת גופנים וסגנון
+	Font Family, Style & Size	משפחת גופנים, סגנון וגודל
+	Free Distort	עיוות חופשי
+	Graphic Style	סגנון גרפי
+	Horizontal & Vertical Align Center	יישור למרכז אופקית ואנכית
+	Horizontal Distribute Center	פיזור מרכזים אופקית
+	Horizontal Distribute Left	פיזור צד שמאל אופקית
+	Horizontal Distribute Right	פיזור צד ימין אופקית
+	Horizontal Distribute Space	פיזור מרווחים אופקית
+	Inner	פנימי
+	Make and Expand	יצירה והרחבה
+	Make with Mesh…	יצירה עם רשת…
+	Make with Top Object	יצירה עם האובייקט העליון
+	Move…	הזזה…
+	New from Template…	חדש מתבנית…
+	Next Object Above	האובייקט הבא מעל
+	Next Object Below	האובייקט הבא מתחת
+	Normal Screen Mode	מצב מסך רגיל
+	Objects	אובייקטים
+	Offset Path…	היסט נתיב…
+	Open Paths	נתיבים פתוחים
+	Other Layers	שכבות אחרות
+	Paste without Formatting	הדבקה ללא עיצוב
+	Presentation Mode	מצב מצגת
+	Print Preview	תצוגה מקדימה להדפסה
+	Recent Fonts	גופנים אחרונים
+	Recolor	צביעה מחדש
+	Recolor Artwork	צביעת גרפיקה מחדש
+	Registered Trademark Symbol	סמל סימן מסחרי רשום
+	Release	גרסה
+	Replicate	שכפול תבנית
+	Reset Bounding Box	איפוס תיבה תוחמת
+	Reset Rotate View	איפוס סיבוב תצוגה
+	Reset with Warp…	איפוס עם עיוות…
+	Rotate…	סיבוב…
+	Same	זהה
+	Save as PDF…	שמירה כ-PDF…
+	Scale Text Attributes	שינוי קנה מידה של תכונות טקסט
+	Scale…	קנה מידה…
+	Select by Color	בחירה לפי צבע
+	Sentence case	אותיות רישיות בתחילת משפט
+	Show Hidden Characters	הצגת תווים מוסתרים
+	Smart Punctuation…	פיסוק חכם…
+	Snap to Point	הצמדה לנקודה
+	Split Into Grid…	פיצול לרשת…
+	Stray Points	נקודות בודדות
+	Stroke Weight	עובי קו מתאר
+	Text Fill Color	צבע מילוי טקסט
+	Text Stroke Color	צבע קו מתאר של טקסט
+	Title Case	אותיות רישיות בראשי מילים
+	Trace	עקיבה (Trace)
+	Transform Again	שינוי צורה שוב
+	Transform Each…	שינוי צורה לכל אחד…
+	Trim View	תצוגת חיתוך
+	Type on a Path	טקסט על נתיב
+	Update Selection	עדכון בחירה
+	Variation	וריאציה
+	Vertical Distribute Bottom	פיזור אנכי לפי קצה תחתון
+	Vertical Distribute Center	פיזור אנכי לפי מרכז
+	Vertical Distribute Space	פיזור רווח אנכי
+	Vertical Distribute Top	פיזור אנכי לפי קצה עליון
+	Zoom to Selection	התקרבות לבחירה
+	Deselect All	ביטול בחירת הכול
+	High Pass	מעבר עליון
+	Opacity	אטימות
+	Actions	פעולות
+	Actual Size	גודל מקורי
+	Angle	זווית
+	Appearance	מראה
+	Arc	קשת
+	Average	ממוצע
+	Bring to Front	הבאה לחזית
+	Canvas	קנבס
+	Check Spelling…	בדיקת איות…
+	Clipping Mask	מסכת גזירה
+	Close All	סגירת הכול
+	Contrast	ניגודיות
+	Convert to Shape	המר לצורה
+	Corner	פינה
+	Delete Layer	מחיקת שכבה
+	Deselect	בטל בחירה
+	Discard	התעלמות
+	Distance	מרחק
+	Distort	עיוות
+	Divide	חלוקה
+	Done	סיום
+	Duplicate	שכפול
+	Edit	עריכה
+	Edit Contents	ערוך תוכן
+	Effect	אפקט
+	Ellipse	אליפסה
+	Entire Font	כל הגופן
+	File Info…	פרטי קובץ…
+	Flatten	השטחה
+	Full Screen Mode	מצב מסך מלא
+	Height	גובה
+	Hide	הסתר
+	History	היסטוריה
+	Image	תמונה
+	Intersect	חיתוך (Intersect)
+	Invert	היפוך
+	Join	חיבור
+	Keyboard Shortcuts	קיצורי מקלדת
+	Keyboard Shortcuts…	קיצורי מקלדת…
+	Layer	שכבה
+	Layers	שכבות
+	Libraries	ספריות
+	Library	ספרייה
+	Lock	נעילה
+	Low	נמוך
+	Measure	מדידה
+	Mirror	שיקוף
+	Modify	עריכה
+	Move	הזזה
+	No selection	אין בחירה
+	Offset	הסטה
+	Open…	פתיחה…
+	Panels	חלוניות
+	Path	נתיב
+	Paths	נתיבים
+	Pattern	תבנית
+	Polygon	מצולע
+	Preferences	העדפות
+	Preferences…	העדפות…
+	Pressure	לחיצה
+	Print…	הדפסה…
+	Punctuation	סימני פיסוק
+	Quality	איכות
+	Radial	רדיאלי
+	Regular	רגיל (Regular)
+	Reselect	בחר מחדש
+	Restore	שחזור
+	Revert	שחזור לשמירה אחרונה
+	Saturation	רוויה
+	Save As…	שמור בשם…
+	Save Selection…	שמור בחירה…
+	Save a Copy…	שמור עותק…
+	Save as Template…	שמירה כתבנית…
+	Segments	מקטעים
+	Send to Back	שליחה לאחור
+	Show All	הצגת הכול
+	Show Grid	הצגת רשת
+	Show Rulers	הצגת סרגלים
+	Show in Folder	הצגה בתיקייה
+	Simplify	פישוט
+	Status	מצב
+	Stroke Color	צבע קו מתאר
+	Subtract	חיסור (Subtract)
+	Swatches	דוגמיות צבע
+	Threshold	סף (Threshold)
+	Tolerance	סבילות (Tolerance)
+	Tool	כלי
+	Twist	פיתול
+	Units	יחידות
+	Untitled	ללא שם
+	Visibility	מצב תצוגה
+	Warp	עיוות צורה (Warp)
+	Width	רוחב
+	About StencilCraft	אודות StencilCraft
+	Blank Document Presets ({count})	הגדרות קבועות מראש למסמך ריק ({count})
+	Brush size	גודל מברשת
+	Design File Compatibility	תאימות קובץ עיצוב
+	Discard changes	השלכת שינויים
+	Erase…	מחיקה…
+	History…	היסטוריה…
+	Image Trace…	מעקב תמונה…
+	Image…	תמונה…
+	Merge…	מיזוג…
+	No Recent Documents	אין מסמכים אחרונים
+	Outline view	תצוגת מתאר
+	Preset Details	פרטי הגדרה קבועה מראש
+	Recent ({count})	אחרונים ({count})
+	Stencil	שבלונה
+	Tutorials	מדריכים
+	Library…	ספרייה…
+	Spelling…	איות…
+	Edit Points	עריכת נקודות
+	Grid Options…	אפשרויות רשת…
+	Millimetres	מילימטרים
+	Show grid	הצגת רשת
+	Show guides	הצגת קווי עזר
+	Delete Points	מחיקת נקודות

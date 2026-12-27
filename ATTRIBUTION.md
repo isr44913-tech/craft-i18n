@@ -2395,3 +2395,15 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
+
+## Hebrew catalogs for AniCraft, Craft Anything, DeckCraft, LightCraft, MaterialCraft, SoundCraft, StencilCraft, TextureCraft, ToonCraft and GridCraft (2026-12-27)
+
+AI-assisted (Muse) clean-room Hebrew translations, written from the plain meaning of the
+English keys in the corresponding catalogs across locales in this repository and following the
+existing Hebrew terminology in `locales/he/`. Rows already translated in other Hebrew catalogs
+were reused verbatim; keys covered by `locales/he/common.tsv` were not duplicated. New rows:
+AniCraft 2,992; Craft Anything 363; DeckCraft 1,601; LightCraft 3,074; MaterialCraft 1,426;
+SoundCraft 1,921; StencilCraft 24; TextureCraft 2,623; ToonCraft 1,112; GridCraft 1,775
+(plus reused rows). No other product's localisation was consulted or copied. No native-speaker
+review has been recorded yet; the new rows are listed in `drafts/he/<app>.tsv` for review.
+Catalog-only; no runtime wiring, language registration or RTL changes in the apps.
