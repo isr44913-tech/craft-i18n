@@ -2407,3 +2407,7 @@ SoundCraft 1,921; StencilCraft 24; TextureCraft 2,623; ToonCraft 1,112; GridCraf
 (plus reused rows). No other product's localisation was consulted or copied. No native-speaker
 review has been recorded yet; the new rows are listed in `drafts/he/<app>.tsv` for review.
 Catalog-only; no runtime wiring, language registration or RTL changes in the apps.
+Update (2026-12-28): 261 additional StencilCraft rows for strings the current app shows,
+taken from craft-i18n#552 by Hagai Baram (@hrb9), AI-assisted clean-room translations from
+the English source (`stencilcraft@e6f8f3f`), credited to @hrb9 and listed as Drafts;
+DeckCraft `Volume`/`Set Zoom` and `Discard` wording corrected following review in #565.
