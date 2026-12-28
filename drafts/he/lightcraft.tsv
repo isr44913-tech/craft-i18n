@@ -1,4 +1,91 @@
 # Draft rows in locales/he/lightcraft.tsv. Not read by the apps.
+	Import Presets
+	Cannot auto-update this installation type. Please download manually.
+	Check Again
+	Check for Updates…
+	Checking for updates…
+	Couldn't start the update ({error})
+	Crop Marks
+	Frame Rate
+	Install
+	Lossy
+	Restart to Update
+	Save or close your open work first; the update restarts the app.
+	The update could not be installed: {reason}
+	The update failed unexpectedly.
+	The update is installed. Close {app} to finish; it restarts by itself.
+	The update stopped unexpectedly.
+	Unit
+	Update and Restart
+	Update ready. Close {app} to install it.
+	by {developer}
+	{app} updated to {version}.
+	All types
+	Apply Preset
+	As Shot
+	Back
+	Bottom bar
+	Burst
+	CPU threads
+	Choose Folder…
+	Clear Filters
+	Clear all
+	Clear cache
+	Copy Name
+	Copy to Clipboard
+	Custom…
+	Density
+	Desktop
+	Downloads
+	End
+	Export Presets
+	Failed
+	Filters
+	Flag
+	Folders
+	Forward
+	Glossy
+	Golden
+	Heal
+	Hex
+	In use
+	Lossless
+	Match
+	Measuring…
+	Mixed
+	Neutral
+	New Folder…
+	New Library…
+	Not Now
+	Other…
+	Pictures
+	Preview size
+	Profile:
+	Recently Added
+	Remove from Favorites
+	Remove from Library…
+	Rename Preset
+	Show less
+	Silver
+	Skip
+	Spot
+	Stopped
+	System Info
+	System Info…
+	Tags
+	Transition
+	Try Again
+	Try again
+	Turn Off
+	Versions
+	Videos
+	What's New
+	White Balance
+	Wide
+	contains
+	is
+	is after
+	is before
 	Crop Mask
 	Crop Mask Opacity
 	Pixel limit

@@ -1,4 +1,68 @@
 # Draft rows in locales/he/anicraft.tsv. Not read by the apps.
+	Box
+	Brush Library
+	Button
+	Centre
+	Chalk
+	Check for Updates…
+	Checking for updates…
+	Class
+	Clear Actions
+	Dash
+	Date added
+	Events
+	Failed
+	Filters
+	High contrast
+	Ink Pen
+	Linear gradient
+	Make Corner
+	Make Smooth
+	Open {name}
+	Publish
+	Radial gradient
+	Release
+	Remove…
+	Replace All
+	Safety
+	Script
+	Start
+	Text alignment
+	This cannot be undone.
+	Variable
+	Waiting
+	to
+@plural	{n} file|{n} files
+@plural	{n} frame|{n} frames
+@plural	{n} result|{n} results
+@plural	{n} row|{n} rows
+	Apply to Stroke
+	Delete Swatch
+	Hard Shadow
+	Remove All
+	Rename Preset
+	Soft Shadow
+	Swap Colours
+	Turn Off
+	Turn On
+	Pivot
+	Side
+	Sides
+	Wide
+	{from} to {to}
+	Back
+	Designer
+	Previous Document
+	built in
+	Not Now
+	Use This Copy
+	Key
+	Relink…
+	Tip
+@plural	{n} column|{n} columns
+	End
+	Pictures
+	Remove Effects
 	$1 puts back a group
 	+ Layer
 	// Type or paste a frame script
