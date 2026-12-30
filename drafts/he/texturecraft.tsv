@@ -1,4 +1,40 @@
 # Draft rows in locales/he/texturecraft.tsv. Not read by the apps.
+	All layers
+	Cloud
+	Copper
+	Count
+	Disable
+	Filters
+	Folders
+	Match
+	Materials
+	missing
+	Reset to defaults
+	Samples
+	Scratches
+	Textures
+	The file dialog couldn't be shown: {error}
+	Tiles
+	{name} copy
+	File size
+	Bake
+	Canceled
+	Check for Updates…
+	Chroma
+	Clear all
+	Divider
+	File format
+	Flat
+	Release Notes
+	Right to Left
+	Sharp
+	Show in folder
+	Spread
+	Sun
+	System fonts
+	Tags
+	Unavailable
+	Waiting
 	"{layer}" can't be filled: select a paint layer or a layer's mask
 	"{layer}" has no paint yet: the filter changes what you paint on it.
 	0 turns autosave off. Copies go to {folder}

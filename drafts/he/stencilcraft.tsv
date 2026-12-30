@@ -1,4 +1,19 @@
 # Draft rows in locales/he/stencilcraft.tsv. Not read by the apps.
+	Action
+	Contiguous
+	Contour
+	Count
+	Custom…
+	Filters
+	Flag
+	Greek
+	Ornaments
+	Reset Workspace
+	Sides
+	Text size
+	Bleed
+	Release
+	Save as PDF…
 	About StencilCraft
 	Blank Document Presets ({count})
 	Brush size
@@ -74,7 +89,6 @@
 	Contributor credits unavailable
 	Convert Point
 	Convert to Path
-	Curve
 	Curve Text…
 	Custom print resolution
 	Cut Mats
@@ -103,7 +117,6 @@
 	DXF…
 	Edit Selected Text…
 	Engrave / Score
-	Erase
 	Erase Color
 	Existing integration is preliminary; physical hardware compatibility is not fully verified.
 	Export Artwork SVG…
@@ -131,7 +144,6 @@
 	Gift Tag
 	Hand (Pan)
 	Heat Transfer T-Shirt
-	Import
 	Internal Offset…
 	Join lines into polylines
 	Kerf Compensation…
@@ -139,7 +151,6 @@
 	Labels, Letter
 	Laser
 	Lattice Distort…
-	Length
 	Line Style
 	Load / Unload Media
 	Load Type
@@ -178,7 +189,6 @@
 	PNG: Autotrace (cut round transparency)
 	Point Editing
 	Point Editing Panel…
-	Polyline
 	Preparation surface
 	Preview Kerf Compensation
 	Print & Cut
@@ -253,7 +263,6 @@
 	Text Style
 	The page extends beyond this mat’s usable cut area.
 	The selected machine has no direct connection for this job.
-	Theme
 	These exports include vector paths only.
 	This profile uses file export in Make.
 	Tiled SVG Sheets…
@@ -282,5 +291,3 @@
 	When drag selecting
 	Without Mat / Roll
 	Work area (mm)
-	Zoom in
-	Zoom out

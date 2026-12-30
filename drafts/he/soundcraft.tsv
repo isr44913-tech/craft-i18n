@@ -1,4 +1,29 @@
 # Draft rows in locales/he/soundcraft.tsv. Not read by the apps.
+@msg	`name` must not be empty
+@msg	`params` must be an object
+@msg	`{k}` must be a number
+	Attack
+	Check for Updates…
+	Disable
+	End
+	Expanded
+@msg	index out of range
+	Key
+	Learn
+	Lookahead
+	Movies
+	Note
+	Parent folder
+	Plate
+	Q
+	Record
+	Release
+	Samples
+	Spot
+	Spread
+	Start
+	Thin
+	Zeros
 	 "{name}" is used by {users}
 	 (alternate playlist)
 	 (resampled to the device rate)
